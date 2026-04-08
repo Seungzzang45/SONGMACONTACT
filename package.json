@@ -1,0 +1,12 @@
+{
+  "name": "songmacontact",
+  "version": "1.0.0",
+  "description": "송도마스터즈 골프클럽 연락처",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
